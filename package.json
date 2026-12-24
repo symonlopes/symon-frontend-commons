@@ -1,0 +1,27 @@
+{
+    "name": "symon-frontend-commons",
+    "version": "1.0.0",
+    "description": "Utilitários, hooks e componentes headless compartilhados de frontend (React)",
+    "type": "module",
+    "exports": {
+        "./api/client": "./src/api/client.js",
+        "./api/viacep": "./src/api/viacep.js",
+        "./hooks/useSessionUser": "./src/hooks/useSessionUser.js",
+        "./components/DashboardShell": "./src/components/DashboardShell.jsx"
+    },
+    "engines": {
+        "node": ">=20.19"
+    },
+    "peerDependencies": {
+        "react": ">=18.0.0",
+        "react-dom": ">=18.0.0"
+    },
+    "peerDependenciesMeta": {
+        "react": {
+            "optional": true
+        },
+        "react-dom": {
+            "optional": true
+        }
+    }
+}
